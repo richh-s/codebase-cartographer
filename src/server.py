@@ -298,6 +298,8 @@ if os.path.exists(UI_DIR):
 
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     if len(sys.argv) > 1:
         REPO_PATH = os.path.abspath(sys.argv[1])
     print(f"🗺️  Cartographer UI: http://localhost:8370")
